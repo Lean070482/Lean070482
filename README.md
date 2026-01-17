@@ -27,6 +27,107 @@ Sou estudante e entusiasta da área de **Desenvolvimento Front-end**, em transi�
 
 ## 📂 Projetos em Destaque
 
+---
+
+
+### 🎓 Cadastro de Alunos / Transporte Universitário – Usuário
+Aplicação web desenvolvida para realizar o **cadastro de alunos**, simulando um sistema real de registro e controle de dados.
+
+🔗 Acesso ao projeto:  
+http://cadastroescolarcorrentes.netlify.app/
+
+**Tecnologias utilizadas:**
+- HTML
+- CSS
+- JavaScript
+
+---
+
+### 🛠️ Cadastro de Alunos / Transporte Universitário – Administrador
+Versão administrativa do sistema de cadastro, voltada para **gerenciamento e visualização dos dados cadastrados**.
+
+🔗 Acesso ao projeto:  
+https://admincadastro.netlify.app/
+
+**Tecnologias utilizadas:**
+- HTML
+- CSS
+- JavaScript
+
+---
+# 💼 Portfólio Pessoal – Leandro Rocha
+
+https://lean070482.github.io/Desafio_javascript-portifolio/
+
+Este projeto é um **site de portfólio pessoal** desenvolvido com o objetivo de apresentar minhas informações profissionais, habilidades técnicas, projetos e experiências de forma organizada, responsiva e dinâmica.
+
+O conteúdo do site é carregado a partir de um arquivo JSON, simulando uma integração com API, o que torna o projeto escalável e de fácil manutenção.
+
+---
+
+## 🚀 Funcionalidades
+
+- Exibição dinâmica de dados pessoais (nome, foto, cargo, localização e contato)
+- Listagem de **hard skills** e **soft skills**
+- Seção de idiomas
+- Portfólio com links para projetos publicados
+- Experiência profissional
+- Layout responsivo
+- Acordeões interativos para melhor organização do conteúdo
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5** – Estrutura semântica  
+- **CSS3** – Estilização e responsividade  
+- **JavaScript (ES6+)** – Manipulação do DOM  
+- **Fetch API** – Consumo de dados externos  
+- **JSON** – Simulação de dados de uma API  
+- **Git & GitHub** – Versionamento de código  
+
+---
+
+## 📂 Estrutura do Projeto
+
+
+
+## 🔄 Funcionamento do Portfólio
+
+Os dados do portfólio são armazenados no arquivo `profile.json`.  
+O JavaScript utiliza a **Fetch API** para buscar essas informações e atualizar o conteúdo da página dinamicamente.
+
+Esse modelo facilita:
+- Atualizações rápidas
+- Organização do código
+- Evolução futura para consumo de APIs reais
+
+---
+
+## 📌 Aprendizados
+
+Durante o desenvolvimento deste projeto, foram reforçados conceitos como:
+- Manipulação do DOM
+- Consumo de dados com Fetch API
+- Organização de projetos front-end
+- Boas práticas de HTML, CSS e JavaScript
+- Versionamento com Git e GitHub
+
+---
+
+## 👨‍💻 Autor
+
+**Leandro Rocha Silva de Moraes**  
+📍 Garanhuns – PE  
+📧 lean070482@gmail.com  
+
+---
+
+⭐ Se este projeto te ajudou ou chamou atenção, deixe uma estrela no repositório!
+
+
+  Outros destaques!!
+  
 * 🎬 **Clone do YouTube**
   HTML • CSS • Flexbox
   Layout moderno focado em organização e responsividade.
@@ -49,7 +150,7 @@ Atuar como **Desenvolvedor Front-end Júnior**, aplicando meus conhecimentos em 
 ## 📫 Contato
 
 * 📧 Email: [lean070482@gmail.com](mailto:lean070482@gmail.com)
-* 💼 GitHub: [https://github.com/SEU_USUARIO](https://github.com/lean070482)
+* 💼 GitHub: [https://github.com/lean070482](https://github.com/lean070482)
 
 ---
 
